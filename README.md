@@ -38,7 +38,9 @@ I'm a Flutter developer focused on building modern mobile and web applications w
 
 ### Currently
 
-Improving my Flutter development skills and building practical projects.
+- Improving Flutter architecture and state management
+- Building reusable UI components and responsive layouts
+- Practicing clean code, Git workflows, and application testing
 
 ---
 
