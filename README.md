@@ -42,6 +42,12 @@ I'm a Flutter developer focused on building modern mobile and web applications w
 - Building reusable UI components and responsive layouts
 - Practicing clean code, Git workflows, and application testing
 
+### Let's Connect
+
+Interested in Flutter projects or learning together? Explore my repositories or open an issue to start a conversation.
+
+<a href="https://github.com/jaloliddinegamberdiyevvv?tab=repositories">View my repositories</a>
+
 ---
 
-Thanks for visiting my profile!..
+Thanks for visiting my profile!
