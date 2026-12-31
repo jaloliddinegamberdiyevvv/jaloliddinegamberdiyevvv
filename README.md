@@ -30,9 +30,11 @@ I'm a Flutter developer focused on building modern mobile and web applications w
 
 ### Personal Projects
 
-- **Auto Tire** — A tire shop management application
-- **Carea** — A car marketplace application
-- **Flurt Tech** — A Flutter and Dart learning platform concept.
+| Project | Description |
+| --- | --- |
+| **Auto Tire** | A tire shop management application for organizing inventory and daily operations |
+| **Carea** | A car marketplace application with modern browsing and listing experiences |
+| **Flurt Tech** | A Flutter and Dart learning platform concept for developers |
 
 ### Currently
 
