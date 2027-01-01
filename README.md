@@ -1,80 +1,52 @@
-# Hi, I'm Jaloliddin Egamberdiyev 👋
+# Hi, I'm Jaloliddin 👋
 
-### Flutter Developer | Dart | TypeScript | Software Development
+### Flutter Developer | Dart | Mobile & Web Applications
 
-I build modern digital products with a focus on clean architecture, intuitive user experiences, and professional UI design.
+<p>
+  <a href="https://github.com/jaloliddinegamberdiyevvv">
+    <img src="https://img.shields.io/badge/GitHub-jaloliddinegamberdiyevvv-181717?style=for-the-badge&logo=github" alt="GitHub profile">
+  </a>
+</p>
 
----
+I'm a Flutter developer focused on building modern mobile and web applications with clean UI, responsive layouts, and reusable components.
 
-## 👨‍💻 About Me
+### About Me
 
-- 📱 Flutter developer focused on mobile application development.
-- 🎨 Passionate about modern UI/UX and responsive interfaces.
-- 💡 Interested in building practical products and solving real-world problems.
-- 🌱 Exploring TypeScript and modern frontend development.
-- 🚀 Always learning, building, and improving.
+- Building personal projects with Flutter and Dart
+- Creating modern and responsive user interfaces
+- Developing practical applications to solve real-world problems
+- Continuously improving my coding skills and software development practices
 
-## 🛠️ Tech Stack
+### Tech Stack
 
-**Mobile Development**
+<p>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
+</p>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=flutter,dart](https://skillicons.dev/icons?i=flutter,dart)" /> \</p>
+### Personal Projects
 
-**Frontend Development**
+| Project | Description |
+| --- | --- |
+| **Auto Tire** | A tire shop management application for organizing inventory and daily operations |
+| **Carea** | A car marketplace application with modern browsing and listing experiences |
+| **Flurt Tech** | A Flutter and Dart learning platform concept for developers |
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=ts,js,html,css,react,vite](https://skillicons.dev/icons?i=ts,js,html,css,react,vite)" />
-\</p>
+### Currently
 
-**Tools & Platforms**
+- Improving Flutter architecture and state management
+- Building reusable UI components and responsive layouts
+- Practicing clean code, Git workflows, and application testing
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,androidstudio](https://skillicons.dev/icons?i=git,github,vscode,figma,androidstudio)" /> \</p>
+### Let's Connect
 
----
+Interested in Flutter projects or learning together? Explore my repositories or open an issue to start a conversation.
 
-## 🚀 Featured Projects
-
-### ⚽ Stadion Go
-
-A football stadium booking application designed to help users discover and reserve football pitches across Uzbekistan.
-
-**Tech:** Flutter · Dart
-
-### 🏆 UZPFL
-
-A mobile application concept for Uzbekistan Professional Football League, bringing league information, match results, standings, statistics, and news together.
-
-**Tech:** Flutter · Dart
-
-### ⚽ GOLAZO
-
-An amateur football tournament management platform concept for organizing local leagues, cups, fixtures, standings, live scores, and player statistics.
-
-**Status:** Planning & Development
+<a href="https://github.com/jaloliddinegamberdiyevvv?tab=repositories">View my repositories</a>
 
 ---
 
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=jaloliddinegamberdiyevvv&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=jaloliddinegamberdiyevvv\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jaloliddinegamberdiyevvv&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jaloliddinegamberdiyevvv\&layout=compact\&theme=transparent\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=jaloliddinegamberdiyevvv&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=jaloliddinegamberdiyevvv\&theme=transparent\&hide_border=true)" /> \</p>
-
----
-
-## 🎯 Current Focus
-
-- Improving Flutter development skills.
-- Learning TypeScript and frontend technologies.
-- Exploring software architecture and scalable application structures.
-- Building meaningful products with professional UI/UX.
-
----
-
-## 🤝 Connect With Me
-
-\<p>   \<a href="[https://github.com/jaloliddinegamberdiyevvv](https://github.com/jaloliddinegamberdiyevvv)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
-
-**Thanks for visiting my profile!**
-
-*Building ideas into digital experiences.* 🚀
+Thanks for visiting my profile!
