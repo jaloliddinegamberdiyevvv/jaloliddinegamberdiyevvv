@@ -56,6 +56,8 @@ I'm a Flutter and web developer focused on building modern mobile and web applic
 
 Interested in Flutter projects or learning together? Explore my repositories or open an issue to start a conversation.
 
+<a href="https://www.linkedin.com/in/jaloliddin-egamberdiyevvv/">Connect with me on LinkedIn</a>
+
 <a href="https://github.com/jaloliddinegamberdiyevvv?tab=repositories">View my repositories</a>
 
 ### 🐍 Contribution snake
