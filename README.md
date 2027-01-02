@@ -49,6 +49,7 @@ I'm a Flutter and web developer focused on building modern mobile and web applic
 
 - Improving Flutter architecture and state management
 - Building reusable UI components and responsive layouts
+- Developing web interfaces with HTML and TypeScript
 - Practicing clean code, Git workflows, and application testing
 
 ### Let's Connect
