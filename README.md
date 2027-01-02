@@ -49,6 +49,9 @@ Interested in Flutter projects or learning together? Explore my repositories or 
 
 ### 🐍 Contribution snake
 
+<p align="center">
+</p>
+
 ### 📊 GitHub Analytics
 
 <p align="center">
