@@ -4,7 +4,7 @@
 
 # Hi, I'm Jaloliddin 👋
 
-### Flutter Developer | Dart | Mobile & Web Applications
+### Flutter & Web Developer | Dart | HTML | TypeScript | Mobile & Web Applications
 
 <p>
   <a href="https://github.com/jaloliddinegamberdiyevvv">
