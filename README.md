@@ -20,6 +20,7 @@ I'm a Flutter and web developer focused on building modern mobile and web applic
 ### About Me
 
 - Building personal projects with Flutter and Dart
+- Building web interfaces with HTML and TypeScript
 - Creating modern and responsive user interfaces
 - Developing practical applications to solve real-world problems
 - Continuously improving my coding skills and software development practices
