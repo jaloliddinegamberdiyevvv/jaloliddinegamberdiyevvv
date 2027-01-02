@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:02569B&height=180&section=header&text=Jaloliddin%20Egamberdiyev&fontSize=38&fontColor=ffffff&animation=fadeIn&desc=Flutter%20%7C%20Web%20Developer&descAlignY=60&descSize=18" alt="Jaloliddin Egamberdiyev profile banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:02569B&height=180&section=header&text=Jaloliddin%20Egamberdiyev&fontSize=38&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=Flutter%20%7C%20Web%20Developer&descAlignY=60&descSize=18" alt="Jaloliddin Egamberdiyev profile banner">
 </p>
 
 # Hi, I'm Jaloliddin 👋
