@@ -10,6 +10,9 @@
   <a href="https://github.com/jaloliddinegamberdiyevvv">
     <img src="https://img.shields.io/badge/GitHub-jaloliddinegamberdiyevvv-181717?style=for-the-badge&logo=github" alt="GitHub profile">
   </a>
+  <a href="https://www.linkedin.com/in/jaloliddin-egamberdiyevvv/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn">
+  </a>
 </p>
 
 I'm a Flutter and web developer focused on building modern mobile and web applications with Dart, HTML, and TypeScript, using clean UI, responsive layouts, and reusable components.
