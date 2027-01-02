@@ -50,6 +50,8 @@ Interested in Flutter projects or learning together? Explore my repositories or 
 ### 🐍 Contribution snake
 
 <p align="center">
+  <picture>
+  </picture>
 </p>
 
 ### 📊 GitHub Analytics
