@@ -49,6 +49,9 @@ Interested in Flutter projects or learning together? Explore my repositories or 
 
 ### 📊 GitHub Analytics
 
+<p align="center">
+</p>
+
 ---
 
 Thanks for visiting my profile!
