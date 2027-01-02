@@ -50,6 +50,7 @@ Interested in Flutter projects or learning together? Explore my repositories or 
 ### 📊 GitHub Analytics
 
 <p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jaloliddinegamberdiyevvv" alt="GitHub Streak" />
 </p>
 
 ---
