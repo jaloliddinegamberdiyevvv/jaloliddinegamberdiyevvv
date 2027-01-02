@@ -12,7 +12,7 @@
   </a>
 </p>
 
-I'm a Flutter developer focused on building modern mobile and web applications with clean UI, responsive layouts, and reusable components.
+I'm a Flutter and web developer focused on building modern mobile and web applications with Dart, HTML, and TypeScript, using clean UI, responsive layouts, and reusable components.
 
 ### About Me
 
