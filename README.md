@@ -51,6 +51,7 @@ Interested in Flutter projects or learning together? Explore my repositories or 
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jaloliddinegamberdiyevvv/jaloliddinegamberdiyevvv/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
 
