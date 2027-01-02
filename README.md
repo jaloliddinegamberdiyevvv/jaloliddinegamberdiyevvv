@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:02569B&height=180&section=header&text=Jaloliddin%20Egamberdiyev&fontSize=38&fontColor=ffffff" alt="Jaloliddin Egamberdiyev profile banner">
+</p>
+
 # Hi, I'm Jaloliddin 👋
 
 ### Flutter Developer | Dart | Mobile & Web Applications
