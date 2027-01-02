@@ -47,6 +47,8 @@ Interested in Flutter projects or learning together? Explore my repositories or 
 
 <a href="https://github.com/jaloliddinegamberdiyevvv?tab=repositories">View my repositories</a>
 
+### 🐍 Contribution snake
+
 ### 📊 GitHub Analytics
 
 <p align="center">
